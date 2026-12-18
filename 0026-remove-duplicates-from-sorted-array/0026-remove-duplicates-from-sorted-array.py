@@ -1,5 +1,5 @@
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
+    def removeDuplicates(self, nums: list[int]) -> int:
         n = len(nums)
         j = 1
 
@@ -8,3 +8,4 @@ class Solution:
                 nums[j] = nums[i]
                 j += 1
         return j
+        
