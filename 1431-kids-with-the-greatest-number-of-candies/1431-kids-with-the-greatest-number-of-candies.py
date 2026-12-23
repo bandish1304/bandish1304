@@ -1,5 +1,5 @@
 class Solution:
-    def kidsWithCandies(self, candies: List[int], extraCandies: int) -> List[bool]:
+    def kidsWithCandies(self, candies: list[int], extraCandies: int) -> list[bool]:
         # first we have to find max number in candies
         greatest = max(candies)
         # then we need to initiate output/result to an empty array
@@ -11,4 +11,5 @@ class Solution:
             else:
                 result.append(False)
         return result
+        
         
