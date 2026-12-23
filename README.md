@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bandish1304/bandish1304/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/bandish1304/bandish1304/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/bandish1304/bandish1304/tree/master/0169-majority-element) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/bandish1304/bandish1304/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Two Pointers
 |  |
 | ------- |
