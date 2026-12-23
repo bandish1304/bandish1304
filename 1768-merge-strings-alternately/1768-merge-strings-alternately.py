@@ -1,6 +1,6 @@
 class Solution:
     def mergeAlternately(self, word1: str, word2: str) -> str:
-        # first initialize i and j to 0 and merge to " "
+         # first initialize i and j to 0 and merge to " "
         i = 0
         j = 0
         merge = ""
@@ -17,5 +17,3 @@ class Solution:
             merge += word2[j:]
         return merge
 
-
-        
