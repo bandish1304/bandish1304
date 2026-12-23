@@ -13,6 +13,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bandish1304/bandish1304/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/bandish1304/bandish1304/tree/master/0088-merge-sorted-array) |
+| [1768-merge-strings-alternately](https://github.com/bandish1304/bandish1304/tree/master/1768-merge-strings-alternately) |
 ## Sorting
 |  |
 | ------- |
@@ -34,4 +35,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/bandish1304/bandish1304/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/bandish1304/bandish1304/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
