@@ -24,5 +24,10 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/bandish1304/bandish1304/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/bandish1304/bandish1304/tree/master/0189-rotate-array) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/bandish1304/bandish1304/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
