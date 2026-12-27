@@ -1,11 +1,10 @@
 class Solution:
-    def longestCommonPrefix(self, strs: List[str]) -> str:
-        ["flower", "flow", "flight"]
-        # So first we have to define the prefix
-        # that is the first word in strings which is strs[0]
+    def longestCommonPrefix(self, strs: list[str]) -> str:
+        # so first I will define my prefix
         prefix = strs[0]
+    # Then I will do the looping
         for i in range(len(prefix)):
-            for word in strs:    # This will check every word in strings
+            for word in strs:
                 if i == len(word) or prefix[i] != word[i]:
-                    return prefix[:i]  # This will give the words till match
+                    return prefix[:i]
         return prefix
