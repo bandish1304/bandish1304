@@ -1,15 +1,12 @@
 class Solution:
     def isSubsequence(self, s: str, t: str) -> bool:
-    #First we create two pointers i and j
-        i = 0
-        j = 0
-
-        while i < len(s) and j < len(t):
-            if s[i] == t[j]:
-                i += 1
-            j += 1
-    # Now check if i is at the last character then its true or its false
-        if i == len(s):
-            return True
-        else:
-            return False
+    # First we initilize the two pointers
+        pointer_s = 0
+        pointer_t = 0
+    # now we check the conditions and do the loops
+        while pointer_s < len(s) and pointer_t < len(t):
+            if s[pointer_s] == t[pointer_t]:
+                pointer_s += 1
+            pointer_t += 1
+        return pointer_s >= len(s)
+        
