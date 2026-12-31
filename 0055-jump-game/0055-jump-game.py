@@ -1,14 +1,13 @@
 class Solution:
-    def canJump(self, nums: List[int]) -> bool:
+    def canJump(self, nums: list[int]) -> bool:
         n = len(nums)
-        # Innitialize target to n-1
+    # first we initialize the target that would be the last number
         target = n-1
 
-        for i in range(n-1, -1, -1):
-            # first make a variable of max_jump
+    # Now we do the loop
+        for i in range(n-1,-1,-1):
+    # now we initialize the max jump
             max_jump = nums[i]
             if max_jump + i >= target:
                 target = i
-
-        return target == 0
-        
+        return target == 0  # return target to 0 means false
