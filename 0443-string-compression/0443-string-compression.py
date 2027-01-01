@@ -1,5 +1,5 @@
 class Solution:
-    def compress(self, chars: List[str]) -> int:
+    def compress(self, chars: list[str]) -> int:
         insert = 0
         i = 0
         while i < len(chars):
